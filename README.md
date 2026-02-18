@@ -5,7 +5,7 @@ A fully functional scientific calculator with basic arithmetic, advanced scienti
 ## 🚀 Live Demo
 
 🔗 **Live Demo:** [https://dshanzz.github.io/CodeAlpha_Calculator/](https://dshanzz.github.io/CodeAlpha_Calculator/)  
-_(Replace with your actual GitHub Pages URL)_
+
 
 ## 📋 Task Requirements Met
 
@@ -129,3 +129,4 @@ This project is for educational purposes as part of the CodeAlpha internship pro
 **Author:** Dilnandh Shan A  
 **Date:** February 2026  
 **GitHub:** [dshanzz](https://github.com/dshanzz)
+
